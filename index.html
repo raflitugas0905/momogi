@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Magang Momogi | [Rafli Tri Hanafi]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .bg-momogi-yellow { background-color: #FFDE00; }
+        .text-momogi-red { color: #E31E24; }
+        .bg-momogi-red { background-color: #E31E24; }
+        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-momogi-red">MOW<span class="text-momogi-yellow font-outline-2" style="-webkit-text-stroke: 1px #E31E24;">Magang</span></h1>
+            <div class="space-x-6 font-semibold">
+                <a href="#about" class="hover:text-momogi-red">About</a>
+                <a href="#projects" class="hover:text-momogi-red">Projects</a>
+                <a href="#contact" class="bg-momogi-red text-white px-4 py-2 rounded-full hover:bg-red-700">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-momogi-yellow py-20 px-6 text-center">
+        <div class="container mx-auto">
+            <div class="w-32 h-32 bg-white rounded-full mx-auto mb-6 border-4 border-momogi-red overflow-hidden">
+                <img src="photo1.jpeg" alt="Foto Profil" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-4xl md:text-6xl font-extrabold text-momogi-red mb-4">HI, I'M Rafli !</h2>
+            <p class="text-xl md:text-2xl font-bold text-gray-700 mb-8 italic">"Ready to bring more MOW to Momogi!"</p>
+            <a href="#projects" class="bg-momogi-red text-white text-lg font-bold px-8 py-3 rounded-full shadow-lg hover:scale-105 transition">Explore My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-16 px-6 container mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h3 class="text-3xl font-bold mb-6 border-b-4 border-momogi-yellow inline-block">Kenapa Momogi?</h3>
+                <p class="text-lg leading-relaxed mb-4">
+                    Saya adalah mahasiswa Sistem Informasi yang tumbuh besar dengan kelezatan Momogi. Bagi saya, Momogi bukan sekadar snack, tapi ikon keceriaan.
+                </p>
+                <p class="text-lg leading-relaxed">
+                    Saya ingin menggabungkan keahlian saya di bidang Consumer Insight Internship, "Transforming Snack Habits into Actionable Insights: Calon Intern Consumer Insight Momogi untuk memastikan Momogi tetap menjadi snack favorit lintas generasi di era digital ini".
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="p-6 bg-white shadow-xl rounded-2xl text-center card-hover border-b-4 border-momogi-red">
+                    <i class="fas fa-lightbulb text-3xl text-momogi-red mb-2"></i>
+                    <p class="font-bold">Creative Thinking</p>
+                </div>
+                <div class="p-6 bg-white shadow-xl rounded-2xl text-center card-hover border-b-4 border-momogi-yellow">
+                    <i class="fas fa-chart-line text-3xl text-momogi-red mb-2"></i>
+                    <p class="font-bold">Market Analysis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-16 bg-gray-100 px-6">
+        <div class="container mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-12 italic text-momogi-red">#MowCreative Projects</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gray-300">
+                        <img src="mow.png" alt="Project 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-left">
+                        <h4 class="font-bold text-xl mb-2">Ide Konten TikTok</h4>
+                        <p class="text-sm text-gray-600">Konsep campaign "Momogi Challenge".</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="analisis.png" alt="Project 2" class="w-full h-48 object-cover">
+                    <div class="p-6 text-left">
+                        <h4 class="font-bold text-xl mb-2">Analisis Kompetitor</h4>
+                        <p class="text-sm text-gray-600">Riset mendalam mengenai tren snack stick di pasar Indonesia tahun 2026.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="GP.png" alt="Project 3" class="w-full h-48 object-cover">
+                    <div class="p-6 text-left">
+                        <h4 class="font-bold text-xl mb-2">Redesign Poster</h4>
+                        <p class="text-sm text-gray-600">Eksperimen visual modern untuk target market Gen-Z.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 text-center">
+        <h3 class="text-3xl font-bold mb-8">Let's Collab</h3>
+        <p class="mb-8 text-gray-600">Saya siap untuk sesi interview atau diskusi ide kreatif lainnya!</p>
+        <div class="flex justify-center space-x-6 text-3xl">
+        <div class="mb-10">
+            <a href="mailto:raflitugas0905@gmail.com" class="text-xl md:text-2xl font-bold text-momogi-red hover:underline transition">
+                <i class="fas fa-envelope mr-2"></i> raflitugas0905@gmail.com
+            </a>
+        </div>
+            <a href="https://instagram.com/fli.exe" target="_blank" class="text-pink-500 hover:scale-110 transition" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-momogi-red text-white py-6 text-center">
+        <p>&copy; 2026 Rafli x Momogi Intern Candidate. Mow Mow Lagi!</p>
+    </footer>
+
+</body>
+</html>
